@@ -30,6 +30,7 @@ class Priyanka:
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
 **Web**<br>
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -55,7 +56,7 @@ class Priyanka:
 One search box for Google Web, Scholar, News, Books and YouTube.
 
 ```mermaid
-flowchart LR
+flowchart TD
     U([User]) --> A[OAuth 2.0<br>Google · GitHub · Microsoft]
     A --> F[Flask app<br>rate limit · sanitisation · XSS protection]
     F --> C{Cached?<br>5 min}
@@ -71,6 +72,9 @@ flowchart LR
 | 🛒 [Electronics Store POS](https://github.com/priyanka20041012ai-cloud/city_electronics) | Java, OOP | Billing, product management, sales calculation, admin and customer functions |
 | 🏥 [Hospital Management System](https://github.com/priyanka20041012ai-cloud/Hospitalmanagement) | Python | Patient registration, appointments, billing and record CRUD |
 | 🎵 Music Playlist Manager | Java, DSA | Add, delete and play songs using linked lists and stacks |
+| 🚗 [PickRide](https://github.com/priyanka20041012ai-cloud/Pickride12) | PHP | PickRide application |
+| 🌐 [PickRide Website](https://github.com/priyanka20041012ai-cloud/PickRide_website) | Web | Website for PickRide |
+| ✊ [Rock Paper Scissors](https://github.com/priyanka20041012ai-cloud/Rock_paper_scissor) | HTML | Browser game |
 
 ## 🎓 Education
 
