@@ -67,6 +67,28 @@ flowchart TD
 
 ⚡ In-memory caching cut redundant API calls by 60%.
 
+### 🗺️ Project Map
+
+```mermaid
+flowchart LR
+    P([👩‍💻 My Projects])
+
+    P --> J[☕ Java]
+    P --> Y[🐍 Python]
+    P --> H[🐘 PHP]
+    P --> W[🌐 Web]
+
+    J --> J1[🛒 Electronics Store POS<br>Billing · Products · Sales]
+    J --> J2[🎵 Music Playlist Manager<br>Linked lists · Stacks]
+
+    Y --> Y1[🏥 Hospital Management<br>Patients · Appointments · Billing]
+
+    H --> H1[🚗 PickRide<br>Application]
+
+    W --> W1[🌐 PickRide Website]
+    W --> W2[✊ Rock Paper Scissors<br>Browser game]
+```
+
 | Project | Tech | What it does |
 |---|---|---|
 | 🛒 [Electronics Store POS](https://github.com/priyanka20041012ai-cloud/city_electronics) | Java, OOP | Billing, product management, sales calculation, admin and customer functions |
