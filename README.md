@@ -1,31 +1,38 @@
-# Hi, I'm Priyanka Mathiyalakan 👋
+Hi, I'm Priyanka Mathiyalakan 👋
 
-**BEng Software Engineering Undergraduate | HND Graduate | Aspiring AI Engineer**
+BEng Software Engineering Undergraduate | HND Graduate | Aspiring AI Engineer
 
-I build desktop, web and database-driven applications, and I'm interested in AI and IoT. I'm seeking an internship or graduate opportunity.
+Email LinkedIn
 
-## 🛠️ Technical Skills
-- **Programming:** Java, Python, PHP, R
-- **Web:** HTML, CSS, JavaScript, Flask
-- **Database:** MySQL
-- **Design:** Figma
-- **Tools:** Git, GitHub, VS Code, NetBeans, Docker, Postman, Swagger
+👩‍💻 About Me
 
-## 🚀 Featured Projects
-- **[PriyankaBot AI](https://github.com/priyanka20041012ai-cloud/PriyankaBot_AI)** (Python, Flask): Multi-source search platform with OAuth 2.0, rate limiting and caching
-- **[Electronics Store POS](https://github.com/priyanka20041012ai-cloud/city_electronics)** (Java): Billing, product management and sales calculation
-- **[Hospital Management System](https://github.com/priyanka20041012ai-cloud/Hospitalmanagement)** (Python): Patient registration, appointments and billing
-- **Music Playlist Manager** (Java): Built with linked lists and stacks
+💡 I build desktop, web and database-driven applications.
+🤖 I'm interested in AI and IoT.
+🎯 I'm seeking an internship or graduate opportunity.
 
-## 📜 Certifications
-- Introduction to Data Science (Cisco)
-- R Programming for Beginners (Simplilearn)
-- Introduction to Artificial Intelligence (Simplilearn)
-- Introduction to Cybersecurity (Simplilearn)
-- Driving AI Success with Microsoft (LinkedIn Learning)
+🛠️ Technical Skills
+Area	Skills
+Programming	
+Web	
+Database	
+Design	
+Tools	
+NetBeans · Swagger
+🚀 Featured Projects
+Project	Tech	Highlights
+🔍 PriyankaBot AI	Python, Flask	Multi-source search platform with OAuth 2.0, rate limiting and caching
+🛒 Electronics Store POS	Java	Billing, product management and sales calculation
+🏥 Hospital Management System	Python	Patient registration, appointments and billing
+🎵 Music Playlist Manager	Java	Built with linked lists and stacks
+📜 Certifications
+Certification	Provider
+Introduction to Data Science	Cisco
+R Programming for Beginners	Simplilearn
+Introduction to Artificial Intelligence	Simplilearn
+Introduction to Cybersecurity	Simplilearn
+Driving AI Success with Microsoft	LinkedIn Learning
+🤝 Leadership
 
-## 🤝 Leadership
-Finance Coordinator, BCAS Food Festival
+💰 Finance Coordinator, BCAS Food Festival
 
-## 📫 Connect
-[Email](mailto:priyankamathiyalakan@gmail.com) | [LinkedIn](https://www.linkedin.com/in/priyankamathiyalakan123)
+📫 Let's Connect!
